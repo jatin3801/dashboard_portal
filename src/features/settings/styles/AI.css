@@ -1,0 +1,42 @@
+.temp-cont {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.btn-cont {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 20px;
+}
+.picker-cont {
+  padding-top: 8px;
+}
+.color-input-cont {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.color-box {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  margin-top: -5px;
+  border: 1px solid #4e4747;
+}
+.color-error {
+  padding: 10px;
+  padding-bottom: 20px;
+}
+.auto-complete {
+  padding-top: 16px;
+}
+
+.model-field {
+  padding-top: 10px;
+}
+
+.field-title_with_info {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}

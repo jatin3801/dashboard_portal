@@ -1,0 +1,38 @@
+.main-cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f7f7f7;
+}
+
+.login-box {
+  padding: 40px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px; /* Adjust the max-width as needed */
+}
+
+.login-box h4 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.login-box p {
+  margin-bottom: 30px;
+  color: #6b7280;
+}
+
+.input-field {
+  margin-bottom: 25px; /* Increased margin for better spacing */
+}
+
+.text-field {
+  padding-bottom: 24px;
+}
+
+.text-field-error {
+  margin-bottom: -41px;
+}

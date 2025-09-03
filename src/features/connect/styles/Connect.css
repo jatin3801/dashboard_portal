@@ -1,0 +1,33 @@
+.connect-container {
+  padding-bottom: 200px;
+  justify-content: center;
+  display: flex;
+}
+
+.connect-content {
+  flex-grow: 1;
+  padding: 20px 20px 40px 20px;
+  border: 2px solid #ececec;
+  margin-top: 50px;
+  border-radius: 9px;
+  max-width: 1238px;
+  height: inherit;
+}
+.connect-outer-script-cont{
+    width: fit-content;
+    padding-top:16px ;
+}
+.connect-script-cont {
+  background: var(--secondary-color);
+  padding: 16px;
+  border-radius: 9px;
+  width: fit-content;
+}
+.connect-copy-cont{
+    border: 1px solid #ececec;
+    border-radius: 12px;
+    padding: 0px 13px;
+    width: fit-content;
+    font-size: 15px;
+    margin: 19px auto;
+}

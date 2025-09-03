@@ -1,0 +1,92 @@
+.activity-container {
+  display: flex;
+  /* height: 100vh; */
+  padding-bottom: 200px;
+  justify-content: center;
+}
+
+.sidebar {
+  width: 200px; 
+  /* background-color: #f7f7f7; */
+  padding: 20px;
+  padding-top: 0px;
+}
+
+.sidebar-heading {
+  font-size: 30px;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-item {
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  font-size: 14px;
+  font-family: system-ui;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 12px;
+}
+
+.sidebar-item.active {
+  background-color: #fafafa;
+  color: var(--primary-color);
+}
+
+.sidebar-item:hover {
+  background-color: #ececec;
+  color: var(--primary-color);
+}
+
+.activity-content {
+  flex-grow: 1;
+  padding: 20px 20px 40px 20px;
+  border: 2px solid #ececec;
+  margin-top: 50px;
+  border-radius: 9px;
+  max-width: 1238px;
+  height: inherit;
+}
+
+.filter-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  align-items: baseline;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+}
+
+.filters input {
+  margin-right: 10px;
+  padding: 5px;
+}
+
+.export-button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.no-data {
+  font-size: 18px;
+  color: gray;
+  text-align: center;
+  padding: 57px 0px;
+  font-weight: 700;
+}

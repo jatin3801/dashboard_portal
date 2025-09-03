@@ -1,0 +1,116 @@
+.chat-logs-container {
+  display: flex;
+  /* height: 100vh; */
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  gap: 18px;
+}
+
+.sessions-list {
+  width: 30%;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow-y: auto;
+  height: 541px;
+  max-height: 541px;
+  height: fit-content;
+  border-bottom: none;
+  /* border-bottom: none;
+    height: fit-content; */
+}
+
+.session-item {
+  padding: 10px;
+  border-bottom: 1px solid #c4bebe;
+  cursor: pointer;
+  border-left: 4px solid transparent;
+  height: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.session-item p {
+  margin: 0;
+  color: #555;
+}
+
+.session-item:hover {
+  background-color: #edecec;
+}
+
+.selected {
+  background-color: #edecec;
+  border-left: 4px solid var(--primary-color);
+}
+
+.conversation {
+  width: 70%;
+  padding: 20px;
+  background-color: #fff;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  height: 500px;
+  max-width: 880px;
+}
+
+.conversation-item {
+  margin-bottom: 20px;
+}
+
+.user-query {
+  background-color: var(--primary-color);
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 80%;
+  margin-left: auto;
+  margin-bottom: 5px;
+  word-wrap: break-word;
+  margin-bottom: 19px;
+  color: white;
+  width: fit-content;
+  font-size: 12px;
+}
+
+.bot-response {
+  background-color: #dddddd;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 80%;
+  margin-bottom: 5px;
+  word-wrap: break-word;
+  width: fit-content;
+  font-size: 12px;
+  list-style-position: inside;
+}
+
+.confidence-score {
+  color: #888;
+  font-size: 12px;
+  margin-top: 5px;
+  text-align: right;
+}
+
+.chat-text {
+  color: black;
+  font-size: 15px;
+}
+
+.summary-heading-line-1 {
+  background: var(--secondary-color);
+  height: 3px;
+  width: 100%;
+  border-radius: 0% 50% 50% 0%;
+}
+
+.summary-heading-line-2 {
+  background: var(--secondary-color);
+  height: 3px;
+  width: 100%;
+  border-radius: 50% 0% 0% 50%;
+}
+
+.summary-heading-cont {
+  display: flex;
+  align-items: center;
+}
